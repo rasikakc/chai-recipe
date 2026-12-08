@@ -5,3 +5,8 @@
 - Milk 1 cup
 - Tea leave : 2 tsp 
 - Sugar: 2 tsp
+
+##Spices (Feature)
+- Crushed ginger: 1 inch
+- Cardemom pods: 2
+
