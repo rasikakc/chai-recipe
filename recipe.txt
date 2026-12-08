@@ -1,7 +1,7 @@
-#Masala Chai recipe
+#Authentica Indian Masala Chai recipe
 
 ## Ingredients
-- water 1 cup 
- Milk 1 cup
-Tea leave : 2 tsp 
-Sugar: 2 tsp
+- Water 1 cup 
+- Milk 1 cup
+- Tea leave : 2 tsp 
+- Sugar: 2 tsp
