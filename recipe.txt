@@ -1,2 +1,18 @@
+
 Crushed ginger: 1 inch
 Cardemom pods: 2
+
+#Authentica Indian Masala Chai recipe
+
+## Ingredients
+- Water 1 cup 
+- Milk 1 cup
+- Tea leave : 2 tsp 
+- Sugar: 2 tsp
+
+##Spices (Feature)
+- Crushed ginger: 1 inch
+- Cardemom pods: 2
+
+Boil water with spices, add tea leaves, pour milk abd simmer for 3 minutes.
+
